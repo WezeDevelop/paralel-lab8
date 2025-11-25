@@ -1,0 +1,14 @@
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/bin/Debug/net9.0/Matrix
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/bin/Debug/net9.0/Matrix.deps.json
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/bin/Debug/net9.0/Matrix.runtimeconfig.json
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/bin/Debug/net9.0/Matrix.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/bin/Debug/net9.0/Matrix.pdb
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.GeneratedMSBuildEditorConfig.editorconfig
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.AssemblyInfoInputs.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.AssemblyInfo.cs
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.csproj.CoreCompileInputs.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/refint/Matrix.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.pdb
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/Matrix.genruntimeconfig.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab8/Matrix/obj/Debug/net9.0/ref/Matrix.dll
